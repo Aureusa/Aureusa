@@ -31,6 +31,7 @@ I am now starting my MSc thesis focused on **characterizing galaxy mergers direc
 - 🌀 [**RaCUN**](https://github.com/Aureusa/racun) - Radio Component Unification via Neural networks: an end-to-end Mask R-CNN pipeline for automated radio component association on the LOFAR Two-metre Sky Survey
 - 🐲 [**DRAGN**](https://github.com/Aureusa/DRAGN) - Deep Removal of AGN: A configuration-driven framework for AGN subtraction from galaxy images
 - 🔬 [**StatSigPy**](https://github.com/Aureusa/StatSigPy) - Statistical Signal Processing library for parameter estimation from noisy data using JAX
+- 📷 [**dashcam-detector**](https://github.com/Aureusa/dashcam-detector) - Hobby project: real-time object detection on a live dashcam feed with RT-DETRv2 (PyTorch/CUDA), streamed with boxes and live stats to a browser over the LAN.
 - 🤖 [**llama-telegram-assistant**](https://github.com/Aureusa/llama-telegram-assistant) - AI-powered Telegram assistant with email management and calendar integration
 - 📈 [**Forecasting_Telegram_Bot**](https://github.com/Aureusa/Forecasting_Telegram_Bot) - A personal project showcasing a Telegram bot for cryptocurrency price predictions using an ensemble of machine learning models
 
